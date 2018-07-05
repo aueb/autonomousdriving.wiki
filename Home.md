@@ -2,7 +2,7 @@ Welcome to the autonomousdriving wiki!
 
 # Ressources
 ## Meetup
-* [Connected Autonomous Driving Stuttgart]
+* [Connected Autonomous Driving Stuttgart](Connected_Autonomous_Driving_Stuttgart)
 * [Connected Autonomous Driving Detroit](Connected_Autonomous_Driving_Detroit)
 
 ## Courses
