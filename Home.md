@@ -4,7 +4,8 @@ Welcome to the autonomousdriving wiki!
 ## Meetup
 * [Connected Autonomous Driving Stuttgart](Connected_Autonomous_Driving_Stuttgart)
 * [Connected Autonomous Driving Detroit](Connected_Autonomous_Driving_Detroit)
-
+## Events
+* http://www.autonomousvehicletechnologyworldexpo.com/en/
 ## Courses
 
 ## Machine Learning
