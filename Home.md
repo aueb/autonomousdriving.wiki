@@ -9,6 +9,7 @@ Welcome to the autonomousdriving wiki!
 ## Courses
 
 ## Machine Learning
+### Bayes probability
 
 ### Repos
 * [JonZeolla](https://github.com/JonZeolla/Presentations)
