@@ -16,11 +16,13 @@ Welcome to the autonomousdriving wiki!
 * https://www.coursera.org/learn/machine-learning
 
 ### Bayes probability
+* https://www.kdnuggets.com/2016/07/bayesian-machine-learning-explained.html
 
 ### Repos
 * [JonZeolla](https://github.com/JonZeolla/Presentations)
 * [Uwe Sterr]()
 * [Michael Ikerman](https://github.com/Alyxion)
+  * [Stanford Machine Learning](https://github.com/Alyxion/Stanford_MachineLearning)
   * [Udacity Selfdriving Car Engineer Nanodegree](https://github.com/Alyxion/Udacity_SelfDrivingCarEngineerNd)
 * [Udacity](http://www.udacity.com)
   * [Udacity Deep Learning](https://github.com/udacity/deep-learning)
