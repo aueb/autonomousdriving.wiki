@@ -9,10 +9,21 @@ Welcome to the autonomousdriving wiki!
 ## Courses
 
 ## Machine Learning
+### Udacity deep learning
+* https://github.com/udacity/deep-learning
+
+### Stanford Machine Learning
+* https://www.coursera.org/learn/machine-learning
+
 ### Bayes probability
 
 ### Repos
 * [JonZeolla](https://github.com/JonZeolla/Presentations)
+* [Uwe Sterr]()
+* [Michael Ikerman](https://github.com/Alyxion)
+  * [Udacity Selfdriving Car Engineer Nanodegree](https://github.com/Alyxion/Udacity_SelfDrivingCarEngineerNd)
+* [Udacity](http://www.udacity.com)
+  * [Udacity Deep Learning](https://github.com/udacity/deep-learning)
 ## Programming
 * [Python](Python)
 
