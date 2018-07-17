@@ -9,6 +9,10 @@ Welcome to the autonomousdriving wiki!
 ## Courses
 
 ## Machine Learning
+* https://www.superhumaninvesting.com/understand-machine-learning-five-minutes/
+### Books
+* Machine Learning @packt Publishing https://www.packtpub.com/tech/Machine-Learning
+
 ### Udacity deep learning
 * https://github.com/udacity/deep-learning
 
