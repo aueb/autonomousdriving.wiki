@@ -23,6 +23,7 @@ Welcome to the autonomousdriving wiki!
 * https://www.kdnuggets.com/2016/07/bayesian-machine-learning-explained.html
 
 ### Robocars
+* Code your own self racing car https://www.skoods.org/#how_it_works
 #### Sunfounder
 * [Sunfounder Repo](https://github.com/sunfounder?tab=repositories)
 * [Sunfounder PiCar](SunfounderPiCar)
