@@ -2,6 +2,8 @@
 ## General
 * #203 Best LIDAR Sensors for Makers (Comparison and Test) 
   * https://www.youtube.com/watch?v=ddxguAzzzJE
+* DF Robot LIDAR Sensors – Getting Started with LIDAR
+  * https://dronebotworkshop.com/getting-started-with-lidar/
 
 * TFmini Library: https://github.com/opensensinglab/tfmini
 * Garmin library: On Sparkfun page
