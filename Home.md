@@ -10,6 +10,7 @@ Welcome to the autonomousdriving wiki!
 
 ## Machine Learning
 * https://www.superhumaninvesting.com/understand-machine-learning-five-minutes/
+
 ### Books
 * Machine Learning @packt Publishing https://www.packtpub.com/tech/Machine-Learning
 
@@ -37,13 +38,16 @@ Welcome to the autonomousdriving wiki!
 
 ### Repos
 * [JonZeolla](https://github.com/JonZeolla/Presentations)
-* [Uwe Sterr]()
+* [Uwe Sterr](https://github.com/uwesterr)
 * [Michael Ikerman](https://github.com/Alyxion)
   * [Stanford Machine Learning](https://github.com/Alyxion/Stanford_MachineLearning)
   * [Udacity Selfdriving Car Engineer Nanodegree](https://github.com/Alyxion/Udacity_SelfDrivingCarEngineerNd)
 * [Udacity](http://www.udacity.com)
   * [Udacity Deep Learning](https://github.com/udacity/deep-learning)
 * [Melih Yazgan](https://github.com/melihyazgan)
+* The Deep Learning Book - Goodfellow, I., Bengio, Y., and Courville, A. (2016)
+  * https://github.com/hadrienj/deepLearningBook-Notes
+  * https://hadrienj.github.io/posts/Deep-Learning-Book-Series-Introduction/
 ## Programming
 * [Python](Python)
 
