@@ -3,7 +3,12 @@ Welcome to the autonomousdriving wiki!
 # Ressources
 ## Meetup
 * [Connected Autonomous Driving Stuttgart](Connected_Autonomous_Driving_Stuttgart)
+
+## other Meetups
+* [DIY Robocars Berkeley](https://www.meetup.com/de-DE/DIYRobocars/)
+* [Esslinger Makerspace Projekt: Autonomen RoboCar bauen](https://www.meetup.com/de-DE/Esslingen-Makerspace/)
 * [Connected Autonomous Driving Detroit](Connected_Autonomous_Driving_Detroit)
+
 ## Events
 * http://www.autonomousvehicletechnologyworldexpo.com/en/
 ## Courses
