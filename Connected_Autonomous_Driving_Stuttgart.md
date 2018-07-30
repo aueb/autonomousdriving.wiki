@@ -7,8 +7,3 @@
 * CAD 05
 * CAD 04
 * CAD 03
-
-## other Meetups
-* [DIY Robocars Berkeley](https://www.meetup.com/de-DE/DIYRobocars/)
-* [Detroit Autonomous Vehicle Meetup](https://www.meetup.com/de-DE/Detroit-Autonomous-Vehicle-Meetup/) 
-* [Esslinger Makerspace Projekt: Autonomen RoboCar bauen](https://www.meetup.com/de-DE/Esslingen-Makerspace/)
