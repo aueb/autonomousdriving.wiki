@@ -1,2 +1,3 @@
-  * Twiiter https://twitter.com/DAVGtech
-  * https://www.meetup.com/de-DE/selfdriving/events/250794848/
+
+* [Detroit Autonomous Vehicle Meetup](https://www.meetup.com/de-DE/Detroit-Autonomous-Vehicle-Meetup/) 
+* Twitter https://twitter.com/DAVGtech
