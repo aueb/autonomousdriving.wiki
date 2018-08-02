@@ -27,4 +27,7 @@ This product is based on ToF (Time of Flight) principle and integrated with uniq
   * https://www.elektor.de/seeedstudio-grove-tf-mini-lidar-laser-ranging
   * http://s.click.aliexpress.com/e/cth5G43q
 
+##  YDLidar X4
+* https://www.elektormagazine.de/news/review-preiswerter-ydlidar-x4-erfasst-360
+* http://ydlidar.com/download
 
