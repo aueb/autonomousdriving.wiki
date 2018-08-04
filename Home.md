@@ -15,6 +15,8 @@ Welcome to the autonomousdriving wiki!
 
 ## Machine Learning
 * https://www.superhumaninvesting.com/understand-machine-learning-five-minutes/
+* MIT Self-Driving Cars: Sacha Arnoud, Director of Engineering, Waymo, https://www.youtube.com/watch?v=LSX3qdy0dFg
+* Palz Autonomous Vehicles https://www.youtube.com/watch?v=GbDXsLW7gSQ
 
 ### Books
 * Machine Learning @packt Publishing https://www.packtpub.com/tech/Machine-Learning
