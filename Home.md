@@ -17,6 +17,9 @@ Welcome to the autonomousdriving wiki!
 * https://www.superhumaninvesting.com/understand-machine-learning-five-minutes/
 * MIT Self-Driving Cars: Sacha Arnoud, Director of Engineering, Waymo, https://www.youtube.com/watch?v=LSX3qdy0dFg
 * Paz Autonomous Vehicles https://www.youtube.com/watch?v=GbDXsLW7gSQ
+* How To Test Autonomous Vehicles
+  * http://semiengineering.com/how-to-test-autonomous-vehicles/
+  * Robust Physical-World Attacks On Deep Learning Visual Classification, https://arxiv.org/pdf/1707.08945.pdf
 
 ### Books
 * Machine Learning @packt Publishing https://www.packtpub.com/tech/Machine-Learning
