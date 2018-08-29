@@ -35,10 +35,16 @@ Welcome to the autonomousdriving wiki!
 
 ### Robocars
 * Code your own self racing car https://www.skoods.org/#how_it_works
+* https://hackaday.com/2017/06/06/self-driving-rc-cars-with-tensorflow-raspberry-pi-or-macbook-onboard/
 #### Sunfounder
 * [Sunfounder Repo](https://github.com/sunfounder?tab=repositories)
 * [Sunfounder PiCar](SunfounderPiCar)
 #### DonkeyCar
+* http://www.donkeycar.com/
+* Doku https://docs.donkeycar.com/guide/build_hardware/
+* http://www.donkeycar.com/examples
+* Simulator http://www.donkeycar.com/updates/simulator
+* https://github.com/wroscoe/donkey
 
 #### Components
 * [Cameras](Camera)
