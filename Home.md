@@ -8,7 +8,7 @@ Welcome to the autonomousdriving wiki!
 * [DIY Robocars Berkeley](https://www.meetup.com/de-DE/DIYRobocars/)
 * [Esslinger Makerspace Projekt: Autonomen RoboCar bauen](https://www.meetup.com/de-DE/Esslingen-Makerspace/)
 * [Connected Autonomous Driving Detroit](Connected_Autonomous_Driving_Detroit)
-* [Autonomous Mobility Berlin](Autonomous Mobility Berlin)
+* [Autonomous Mobility Berlin](Autonomous_Mobility_Berlin)
 
 ## Events
 * http://www.autonomousvehicletechnologyworldexpo.com/en/
