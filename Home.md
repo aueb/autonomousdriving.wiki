@@ -66,6 +66,9 @@ Welcome to the autonomousdriving wiki!
 * The Deep Learning Book - Goodfellow, I., Bengio, Y., and Courville, A. (2016)
   * https://github.com/hadrienj/deepLearningBook-Notes
   * https://hadrienj.github.io/posts/Deep-Learning-Book-Series-Introduction/
+* Cometa / Antonia
+  * https://github.com/cometa/autonomia
+
 ## Programming
 * [Python](Python)
 
