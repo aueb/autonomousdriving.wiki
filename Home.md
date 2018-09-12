@@ -21,7 +21,8 @@ Welcome to the autonomousdriving wiki!
 * How To Test Autonomous Vehicles
   * http://semiengineering.com/how-to-test-autonomous-vehicles/
   * Robust Physical-World Attacks On Deep Learning Visual Classification, https://arxiv.org/pdf/1707.08945.pdf
-
+* MIT 6.S094: Deep Learning for Self-Driving Cars
+  * https://selfdrivingcars.mit.edu
 ### Books
 * Machine Learning @packt Publishing https://www.packtpub.com/tech/Machine-Learning
 
