@@ -14,7 +14,7 @@ Welcome to the autonomousdriving wiki!
 * http://www.autonomousvehicletechnologyworldexpo.com/en/
 ## Courses
 
-## Machine Learning
+### Machine Learning
 * https://www.superhumaninvesting.com/understand-machine-learning-five-minutes/
 * MIT Self-Driving Cars: Sacha Arnoud, Director of Engineering, Waymo, https://www.youtube.com/watch?v=LSX3qdy0dFg
 * Paz Autonomous Vehicles https://www.youtube.com/watch?v=GbDXsLW7gSQ
@@ -23,7 +23,7 @@ Welcome to the autonomousdriving wiki!
   * Robust Physical-World Attacks On Deep Learning Visual Classification, https://arxiv.org/pdf/1707.08945.pdf
 * MIT 6.S094: Deep Learning for Self-Driving Cars
   * https://selfdrivingcars.mit.edu
-### Books
+#### Books
 * Machine Learning @packt Publishing https://www.packtpub.com/tech/Machine-Learning
 
 ### Udacity deep learning
@@ -53,6 +53,9 @@ Welcome to the autonomousdriving wiki!
 * [LiDar](Lidar)
 * [Consoles](Consoles)
 
+## Companies
+* Sandvik https://www.home.sandvik/de/
+* Terberg https://www.terbergspecialvehicles.com/en/
 
 ### Repos
 * [JonZeolla](https://github.com/JonZeolla/Presentations)
