@@ -25,12 +25,17 @@ Welcome to the autonomousdriving wiki!
   * https://selfdrivingcars.mit.edu
 * Machine Learning is Fun!
   * https://medium.com/@ageitgey/machine-learning-is-fun-80ea3ec3c471
+
+#### CCCS Vortragsreihe in der Stuttgarter Stadtbibliothek
 * Machine Learning: Technik mit gesellschaftlichen Nebenwirkungen
   * https://www.cccs.de/events/201810-machinelearning2/
   * mit Folien und Podcast
 * Machine Learning: Die Welt durch Modellbildung verstehen
    * https://www.cccs.de/events/201808-machinelearning1/
    * mit Folien und Podcast
+* Security in autonomen Fahrzeugen
+   * https://www.cccs.de/events/201811-security-in-autonomen-fahrzeugen/
+   * Folien und Mitschnitt folgt
 
 #### Books
 * Machine Learning @packt Publishing https://www.packtpub.com/tech/Machine-Learning
