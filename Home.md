@@ -23,6 +23,15 @@ Welcome to the autonomousdriving wiki!
   * Robust Physical-World Attacks On Deep Learning Visual Classification, https://arxiv.org/pdf/1707.08945.pdf
 * MIT 6.S094: Deep Learning for Self-Driving Cars
   * https://selfdrivingcars.mit.edu
+* Machine Learning is Fun!
+  * https://medium.com/@ageitgey/machine-learning-is-fun-80ea3ec3c471
+* Machine Learning: Technik mit gesellschaftlichen Nebenwirkungen
+  * https://www.cccs.de/events/201810-machinelearning2/
+  * mit Folien und Podcast
+* Machine Learning: Die Welt durch Modellbildung verstehen
+   * https://www.cccs.de/events/201808-machinelearning1/
+   * mit Folien und Podcast
+
 #### Books
 * Machine Learning @packt Publishing https://www.packtpub.com/tech/Machine-Learning
 
