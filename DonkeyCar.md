@@ -1,3 +1,6 @@
+## Sensors
+* [Lidars](Lidar)
+
 ## Doku
 * http://www.donkeycar.com/
 * Doku https://docs.donkeycar.com/guide/build_hardware/
