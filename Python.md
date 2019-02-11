@@ -12,4 +12,8 @@
   * * https://ocw.mit.edu/courses/electrical-engineering-and-computer-science/6-00sc-introduction-to-computer-science-and-programming-spring-2011/
   * https://www.youtube.com/watch?v=bX3jvD7XFPs&list=PLWVNTymuyQ35gXD-oMrpAJ_mQy5_N8A7N&index=17&t=124s
 
+## Links
+* CCC Ulm Chaosseminar Python 
+  * https://ulm.ccc.de/ChaosSeminar/2016/09_Python
+
 
