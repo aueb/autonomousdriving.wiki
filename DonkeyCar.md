@@ -1,6 +1,7 @@
 ## Sensors
 * [Lidars](Lidar)
-* [Kameras](Kameras)
+* [Kamerasysteme](Kamerasysteme)
+* [Ultraschall](Ultraschall)
 
 ## Doku
 * http://www.donkeycar.com/
