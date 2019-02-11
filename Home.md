@@ -57,7 +57,7 @@ Welcome to the autonomousdriving wiki!
 * [Sunfounder PiCar](SunfounderPiCar)
 #### [DonkeyCar](DonkeyCar)
 #### Components
-* [Cameras](Camera)
+* [Kamerasysteme](Kamerasysteme)
 * [LiDar](Lidar)
 * [Consoles](Consoles)
 
