@@ -3,5 +3,7 @@
   * on Github https://github.com/infusion/Fritzing/tree/master/Nunchuk
 
 ## WiiMote
+* https://github.com/the-raspberry-pi-guy/Wiimote
+* https://github.com/Flafla2/Unity-Wiimote
 
 ## PS4 Controller
