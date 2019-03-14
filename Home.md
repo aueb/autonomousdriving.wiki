@@ -79,6 +79,8 @@ Welcome to the autonomousdriving wiki!
   * https://hadrienj.github.io/posts/Deep-Learning-Book-Series-Introduction/
 * Cometa / Antonia
   * https://github.com/cometa/autonomia
+* Sean (ASRG-D)
+  * https://github.com/d0rkv4d3r/RoboCars
 
 ## Programming
 * [Python](Python)
