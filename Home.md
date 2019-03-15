@@ -61,6 +61,10 @@ Welcome to the autonomousdriving wiki!
 * [LiDar](Lidar)
 * [Consoles](Consoles)
 
+#### Mars Rover
+* https://www.adeept.com/adeept-mars-rover-picar-b-wifi-smart-robot-car-kit-for-raspberry-pi-3-model-b-b-2b-speech-recognition-opencv-target-tracking-stem-kit_p0117_s0030.html
+* 
+
 ## Companies
 * Sandvik https://www.home.sandvik/de/
 * Terberg https://www.terbergspecialvehicles.com/en/
