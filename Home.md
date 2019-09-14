@@ -25,6 +25,11 @@ Welcome to the autonomousdriving wiki!
   * https://selfdrivingcars.mit.edu
 * Machine Learning is Fun!
   * https://medium.com/@ageitgey/machine-learning-is-fun-80ea3ec3c471
+* CS231n: Convolutional Neural Networks for Visual Recognition
+  * http://cs231n.stanford.edu/
+  * http://cs231n.github.io/
+  * AWS Tutorial http://cs231n.github.io/aws-tutorial/
+  * Google Cloud Tutorial https://github.com/cs231n/gcloud
 
 #### CCCS Vortragsreihe in der Stuttgarter Stadtbibliothek
 * Machine Learning: Technik mit gesellschaftlichen Nebenwirkungen
