@@ -30,6 +30,10 @@ Welcome to the autonomousdriving wiki!
   * http://cs231n.github.io/
   * AWS Tutorial http://cs231n.github.io/aws-tutorial/
   * Google Cloud Tutorial https://github.com/cs231n/gcloud
+* Lex Fridman
+  * Youtube Channel https://www.youtube.com/channel/UCSHZKyawb77ixDdsGog4iWA
+
+
 
 #### CCCS Vortragsreihe in der Stuttgarter Stadtbibliothek
 * Machine Learning: Technik mit gesellschaftlichen Nebenwirkungen
